@@ -1,0 +1,1250 @@
+{
+  "IndicConformer__bengali": {
+    "model": "IndicConformer",
+    "language": "bengali",
+    "n_utterances": 1114,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.0286,
+    "distance_ci95": [
+      0.0253,
+      0.0321
+    ],
+    "severity_counts": {
+      "Minor": 1060,
+      "Moderate": 46,
+      "Severe": 8,
+      "Critical": 0
+    },
+    "severity_pct": {
+      "Minor": 0.9515,
+      "Moderate": 0.0413,
+      "Severe": 0.0072,
+      "Critical": 0.0
+    },
+    "pct_severe_plus_critical": 0.0072,
+    "harm_index_linear": 1.0557,
+    "harm_index_convex": 1.0628
+  },
+  "IndicConformer__bodo": {
+    "model": "IndicConformer",
+    "language": "bodo",
+    "n_utterances": 1291,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.132,
+    "distance_ci95": [
+      0.1206,
+      0.1439
+    ],
+    "severity_counts": {
+      "Minor": 973,
+      "Moderate": 188,
+      "Severe": 73,
+      "Critical": 57
+    },
+    "severity_pct": {
+      "Minor": 0.7537,
+      "Moderate": 0.1456,
+      "Severe": 0.0565,
+      "Critical": 0.0442
+    },
+    "pct_severe_plus_critical": 0.1007,
+    "harm_index_linear": 1.3912,
+    "harm_index_convex": 1.6243
+  },
+  "IndicConformer__dogri": {
+    "model": "IndicConformer",
+    "language": "dogri",
+    "n_utterances": 972,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.0445,
+    "distance_ci95": [
+      0.0406,
+      0.049
+    ],
+    "severity_counts": {
+      "Minor": 924,
+      "Moderate": 37,
+      "Severe": 9,
+      "Critical": 2
+    },
+    "severity_pct": {
+      "Minor": 0.9506,
+      "Moderate": 0.0381,
+      "Severe": 0.0093,
+      "Critical": 0.0021
+    },
+    "pct_severe_plus_critical": 0.0113,
+    "harm_index_linear": 1.0628,
+    "harm_index_convex": 1.0802
+  },
+  "IndicConformer__hindi": {
+    "model": "IndicConformer",
+    "language": "hindi",
+    "n_utterances": 1420,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.0478,
+    "distance_ci95": [
+      0.0436,
+      0.0519
+    ],
+    "severity_counts": {
+      "Minor": 1279,
+      "Moderate": 122,
+      "Severe": 19,
+      "Critical": 0
+    },
+    "severity_pct": {
+      "Minor": 0.9007,
+      "Moderate": 0.0859,
+      "Severe": 0.0134,
+      "Critical": 0.0
+    },
+    "pct_severe_plus_critical": 0.0134,
+    "harm_index_linear": 1.1127,
+    "harm_index_convex": 1.1261
+  },
+  "IndicConformer__kashmiri": {
+    "model": "IndicConformer",
+    "language": "kashmiri",
+    "n_utterances": 1173,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.0581,
+    "distance_ci95": [
+      0.053,
+      0.0635
+    ],
+    "severity_counts": {
+      "Minor": 1074,
+      "Moderate": 82,
+      "Severe": 10,
+      "Critical": 7
+    },
+    "severity_pct": {
+      "Minor": 0.9156,
+      "Moderate": 0.0699,
+      "Severe": 0.0085,
+      "Critical": 0.006
+    },
+    "pct_severe_plus_critical": 0.0145,
+    "harm_index_linear": 1.1049,
+    "harm_index_convex": 1.1373
+  },
+  "IndicConformer__santali": {
+    "model": "IndicConformer",
+    "language": "santali",
+    "n_utterances": 1232,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.1295,
+    "distance_ci95": [
+      0.1188,
+      0.1401
+    ],
+    "severity_counts": {
+      "Minor": 913,
+      "Moderate": 201,
+      "Severe": 66,
+      "Critical": 52
+    },
+    "severity_pct": {
+      "Minor": 0.7411,
+      "Moderate": 0.1631,
+      "Severe": 0.0536,
+      "Critical": 0.0422
+    },
+    "pct_severe_plus_critical": 0.0958,
+    "harm_index_linear": 1.3969,
+    "harm_index_convex": 1.6193
+  },
+  "IndicConformer__tamil": {
+    "model": "IndicConformer",
+    "language": "tamil",
+    "n_utterances": 1503,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.0426,
+    "distance_ci95": [
+      0.039,
+      0.0465
+    ],
+    "severity_counts": {
+      "Minor": 1402,
+      "Moderate": 77,
+      "Severe": 23,
+      "Critical": 1
+    },
+    "severity_pct": {
+      "Minor": 0.9328,
+      "Moderate": 0.0512,
+      "Severe": 0.0153,
+      "Critical": 0.0007
+    },
+    "pct_severe_plus_critical": 0.016,
+    "harm_index_linear": 1.0838,
+    "harm_index_convex": 1.1018
+  },
+  "IndicConformer__urdu": {
+    "model": "IndicConformer",
+    "language": "urdu",
+    "n_utterances": 1244,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.0349,
+    "distance_ci95": [
+      0.0307,
+      0.0391
+    ],
+    "severity_counts": {
+      "Minor": 1155,
+      "Moderate": 73,
+      "Severe": 16,
+      "Critical": 0
+    },
+    "severity_pct": {
+      "Minor": 0.9285,
+      "Moderate": 0.0587,
+      "Severe": 0.0129,
+      "Critical": 0.0
+    },
+    "pct_severe_plus_critical": 0.0129,
+    "harm_index_linear": 1.0844,
+    "harm_index_convex": 1.0973
+  },
+  "predictions_bengali.csv__bengali": {
+    "model": "predictions_bengali.csv",
+    "language": "bengali",
+    "n_utterances": 1113,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.0735,
+    "distance_ci95": [
+      0.0679,
+      0.0793
+    ],
+    "severity_counts": {
+      "Minor": 964,
+      "Moderate": 114,
+      "Severe": 34,
+      "Critical": 1
+    },
+    "severity_pct": {
+      "Minor": 0.8661,
+      "Moderate": 0.1024,
+      "Severe": 0.0305,
+      "Critical": 0.0009
+    },
+    "pct_severe_plus_critical": 0.0314,
+    "harm_index_linear": 1.1662,
+    "harm_index_convex": 1.2004
+  },
+  "predictions_bodo.csv__bodo": {
+    "model": "predictions_bodo.csv",
+    "language": "bodo",
+    "n_utterances": 1290,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.8619,
+    "distance_ci95": [
+      0.854,
+      0.8697
+    ],
+    "severity_counts": {
+      "Minor": 1,
+      "Moderate": 6,
+      "Severe": 74,
+      "Critical": 1209
+    },
+    "severity_pct": {
+      "Minor": 0.0008,
+      "Moderate": 0.0047,
+      "Severe": 0.0574,
+      "Critical": 0.9372
+    },
+    "pct_severe_plus_critical": 0.9946,
+    "harm_index_linear": 3.931,
+    "harm_index_convex": 7.7372
+  },
+  "predictions_dogri.csv__dogri": {
+    "model": "predictions_dogri.csv",
+    "language": "dogri",
+    "n_utterances": 971,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.3047,
+    "distance_ci95": [
+      0.2962,
+      0.3132
+    ],
+    "severity_counts": {
+      "Minor": 107,
+      "Moderate": 538,
+      "Severe": 296,
+      "Critical": 30
+    },
+    "severity_pct": {
+      "Minor": 0.1102,
+      "Moderate": 0.5541,
+      "Severe": 0.3048,
+      "Critical": 0.0309
+    },
+    "pct_severe_plus_critical": 0.3357,
+    "harm_index_linear": 2.2564,
+    "harm_index_convex": 2.6849
+  },
+  "predictions_hindi.csv__hindi": {
+    "model": "predictions_hindi.csv",
+    "language": "hindi",
+    "n_utterances": 1419,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.123,
+    "distance_ci95": [
+      0.1148,
+      0.1315
+    ],
+    "severity_counts": {
+      "Minor": 1039,
+      "Moderate": 235,
+      "Severe": 115,
+      "Critical": 30
+    },
+    "severity_pct": {
+      "Minor": 0.7322,
+      "Moderate": 0.1656,
+      "Severe": 0.081,
+      "Critical": 0.0211
+    },
+    "pct_severe_plus_critical": 0.1022,
+    "harm_index_linear": 1.3911,
+    "harm_index_convex": 1.5567
+  },
+  "predictions_kashmiri.csv__kashmiri": {
+    "model": "predictions_kashmiri.csv",
+    "language": "kashmiri",
+    "n_utterances": 1172,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.3513,
+    "distance_ci95": [
+      0.3425,
+      0.3593
+    ],
+    "severity_counts": {
+      "Minor": 80,
+      "Moderate": 542,
+      "Severe": 498,
+      "Critical": 52
+    },
+    "severity_pct": {
+      "Minor": 0.0683,
+      "Moderate": 0.4625,
+      "Severe": 0.4249,
+      "Critical": 0.0444
+    },
+    "pct_severe_plus_critical": 0.4693,
+    "harm_index_linear": 2.4454,
+    "harm_index_convex": 3.0478
+  },
+  "predictions_santali.csv__santali": {
+    "model": "predictions_santali.csv",
+    "language": "santali",
+    "n_utterances": 1231,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.9996,
+    "distance_ci95": [
+      0.9993,
+      0.9999
+    ],
+    "severity_counts": {
+      "Minor": 0,
+      "Moderate": 0,
+      "Severe": 0,
+      "Critical": 1231
+    },
+    "severity_pct": {
+      "Minor": 0.0,
+      "Moderate": 0.0,
+      "Severe": 0.0,
+      "Critical": 1.0
+    },
+    "pct_severe_plus_critical": 1.0,
+    "harm_index_linear": 4.0,
+    "harm_index_convex": 8.0
+  },
+  "predictions_tamil.csv__tamil": {
+    "model": "predictions_tamil.csv",
+    "language": "tamil",
+    "n_utterances": 1502,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1163,
+    "distance_ci95": [
+      0.1099,
+      0.1225
+    ],
+    "severity_counts": {
+      "Minor": 1130,
+      "Moderate": 262,
+      "Severe": 97,
+      "Critical": 13
+    },
+    "severity_pct": {
+      "Minor": 0.7523,
+      "Moderate": 0.1744,
+      "Severe": 0.0646,
+      "Critical": 0.0087
+    },
+    "pct_severe_plus_critical": 0.0732,
+    "harm_index_linear": 1.3296,
+    "harm_index_convex": 1.4288
+  },
+  "predictions_urdu.csv__urdu": {
+    "model": "predictions_urdu.csv",
+    "language": "urdu",
+    "n_utterances": 1243,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1133,
+    "distance_ci95": [
+      0.106,
+      0.1212
+    ],
+    "severity_counts": {
+      "Minor": 944,
+      "Moderate": 197,
+      "Severe": 88,
+      "Critical": 14
+    },
+    "severity_pct": {
+      "Minor": 0.7595,
+      "Moderate": 0.1585,
+      "Severe": 0.0708,
+      "Critical": 0.0113
+    },
+    "pct_severe_plus_critical": 0.0821,
+    "harm_index_linear": 1.3339,
+    "harm_index_convex": 1.4497
+  },
+  "SeamlessM4T__bengali": {
+    "model": "SeamlessM4T",
+    "language": "bengali",
+    "n_utterances": 1114,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1012,
+    "distance_ci95": [
+      0.0947,
+      0.1087
+    ],
+    "severity_counts": {
+      "Minor": 875,
+      "Moderate": 176,
+      "Severe": 58,
+      "Critical": 5
+    },
+    "severity_pct": {
+      "Minor": 0.7855,
+      "Moderate": 0.158,
+      "Severe": 0.0521,
+      "Critical": 0.0045
+    },
+    "pct_severe_plus_critical": 0.0566,
+    "harm_index_linear": 1.2756,
+    "harm_index_convex": 1.3456
+  },
+  "SeamlessM4T__bodo": {
+    "model": "SeamlessM4T",
+    "language": "bodo",
+    "n_utterances": 1291,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.9024,
+    "distance_ci95": [
+      0.8944,
+      0.9105
+    ],
+    "severity_counts": {
+      "Minor": 0,
+      "Moderate": 7,
+      "Severe": 63,
+      "Critical": 1221
+    },
+    "severity_pct": {
+      "Minor": 0.0,
+      "Moderate": 0.0054,
+      "Severe": 0.0488,
+      "Critical": 0.9458
+    },
+    "pct_severe_plus_critical": 0.9946,
+    "harm_index_linear": 3.9404,
+    "harm_index_convex": 7.7723
+  },
+  "SeamlessM4T__dogri": {
+    "model": "SeamlessM4T",
+    "language": "dogri",
+    "n_utterances": 972,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2781,
+    "distance_ci95": [
+      0.2707,
+      0.286
+    ],
+    "severity_counts": {
+      "Minor": 119,
+      "Moderate": 630,
+      "Severe": 205,
+      "Critical": 18
+    },
+    "severity_pct": {
+      "Minor": 0.1224,
+      "Moderate": 0.6481,
+      "Severe": 0.2109,
+      "Critical": 0.0185
+    },
+    "pct_severe_plus_critical": 0.2294,
+    "harm_index_linear": 2.1255,
+    "harm_index_convex": 2.4105
+  },
+  "SeamlessM4T__hindi": {
+    "model": "SeamlessM4T",
+    "language": "hindi",
+    "n_utterances": 1420,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1825,
+    "distance_ci95": [
+      0.1733,
+      0.1909
+    ],
+    "severity_counts": {
+      "Minor": 767,
+      "Moderate": 421,
+      "Severe": 188,
+      "Critical": 44
+    },
+    "severity_pct": {
+      "Minor": 0.5401,
+      "Moderate": 0.2965,
+      "Severe": 0.1324,
+      "Critical": 0.031
+    },
+    "pct_severe_plus_critical": 0.1634,
+    "harm_index_linear": 1.6542,
+    "harm_index_convex": 1.9106
+  },
+  "SeamlessM4T__kashmiri": {
+    "model": "SeamlessM4T",
+    "language": "kashmiri",
+    "n_utterances": 1173,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2808,
+    "distance_ci95": [
+      0.2723,
+      0.2895
+    ],
+    "severity_counts": {
+      "Minor": 179,
+      "Moderate": 678,
+      "Severe": 290,
+      "Critical": 26
+    },
+    "severity_pct": {
+      "Minor": 0.1526,
+      "Moderate": 0.578,
+      "Severe": 0.2472,
+      "Critical": 0.0222
+    },
+    "pct_severe_plus_critical": 0.2694,
+    "harm_index_linear": 2.139,
+    "harm_index_convex": 2.4749
+  },
+  "SeamlessM4T__santali": {
+    "model": "SeamlessM4T",
+    "language": "santali",
+    "n_utterances": 1232,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.9996,
+    "distance_ci95": [
+      0.9993,
+      0.9999
+    ],
+    "severity_counts": {
+      "Minor": 0,
+      "Moderate": 0,
+      "Severe": 0,
+      "Critical": 1232
+    },
+    "severity_pct": {
+      "Minor": 0.0,
+      "Moderate": 0.0,
+      "Severe": 0.0,
+      "Critical": 1.0
+    },
+    "pct_severe_plus_critical": 1.0,
+    "harm_index_linear": 4.0,
+    "harm_index_convex": 8.0
+  },
+  "SeamlessM4T__tamil": {
+    "model": "SeamlessM4T",
+    "language": "tamil",
+    "n_utterances": 1503,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.179,
+    "distance_ci95": [
+      0.1723,
+      0.1857
+    ],
+    "severity_counts": {
+      "Minor": 765,
+      "Moderate": 570,
+      "Severe": 154,
+      "Critical": 14
+    },
+    "severity_pct": {
+      "Minor": 0.509,
+      "Moderate": 0.3792,
+      "Severe": 0.1025,
+      "Critical": 0.0093
+    },
+    "pct_severe_plus_critical": 0.1118,
+    "harm_index_linear": 1.6121,
+    "harm_index_convex": 1.7518
+  },
+  "SeamlessM4T__urdu": {
+    "model": "SeamlessM4T",
+    "language": "urdu",
+    "n_utterances": 1244,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.0961,
+    "distance_ci95": [
+      0.0896,
+      0.1028
+    ],
+    "severity_counts": {
+      "Minor": 984,
+      "Moderate": 180,
+      "Severe": 78,
+      "Critical": 2
+    },
+    "severity_pct": {
+      "Minor": 0.791,
+      "Moderate": 0.1447,
+      "Severe": 0.0627,
+      "Critical": 0.0016
+    },
+    "pct_severe_plus_critical": 0.0643,
+    "harm_index_linear": 1.2749,
+    "harm_index_convex": 1.3441
+  },
+  "MMS__bengali": {
+    "model": "MMS",
+    "language": "bengali",
+    "n_utterances": 1114,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1826,
+    "distance_ci95": [
+      0.1735,
+      0.1926
+    ],
+    "severity_counts": {
+      "Minor": 646,
+      "Moderate": 247,
+      "Severe": 210,
+      "Critical": 11
+    },
+    "severity_pct": {
+      "Minor": 0.5799,
+      "Moderate": 0.2217,
+      "Severe": 0.1885,
+      "Critical": 0.0099
+    },
+    "pct_severe_plus_critical": 0.1984,
+    "harm_index_linear": 1.6284,
+    "harm_index_convex": 1.8564
+  },
+  "MMS__dogri": {
+    "model": "MMS",
+    "language": "dogri",
+    "n_utterances": 972,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1588,
+    "distance_ci95": [
+      0.1522,
+      0.165
+    ],
+    "severity_counts": {
+      "Minor": 601,
+      "Moderate": 301,
+      "Severe": 70,
+      "Critical": 0
+    },
+    "severity_pct": {
+      "Minor": 0.6183,
+      "Moderate": 0.3097,
+      "Severe": 0.072,
+      "Critical": 0.0
+    },
+    "pct_severe_plus_critical": 0.072,
+    "harm_index_linear": 1.4537,
+    "harm_index_convex": 1.5257
+  },
+  "MMS__hindi": {
+    "model": "MMS",
+    "language": "hindi",
+    "n_utterances": 1420,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2172,
+    "distance_ci95": [
+      0.2092,
+      0.2251
+    ],
+    "severity_counts": {
+      "Minor": 611,
+      "Moderate": 480,
+      "Severe": 314,
+      "Critical": 15
+    },
+    "severity_pct": {
+      "Minor": 0.4303,
+      "Moderate": 0.338,
+      "Severe": 0.2211,
+      "Critical": 0.0106
+    },
+    "pct_severe_plus_critical": 0.2317,
+    "harm_index_linear": 1.812,
+    "harm_index_convex": 2.0754
+  },
+  "MMS__santali": {
+    "model": "MMS",
+    "language": "santali",
+    "n_utterances": 1232,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.9123,
+    "distance_ci95": [
+      0.9074,
+      0.9171
+    ],
+    "severity_counts": {
+      "Minor": 0,
+      "Moderate": 0,
+      "Severe": 0,
+      "Critical": 1232
+    },
+    "severity_pct": {
+      "Minor": 0.0,
+      "Moderate": 0.0,
+      "Severe": 0.0,
+      "Critical": 1.0
+    },
+    "pct_severe_plus_critical": 1.0,
+    "harm_index_linear": 4.0,
+    "harm_index_convex": 8.0
+  },
+  "MMS__tamil": {
+    "model": "MMS",
+    "language": "tamil",
+    "n_utterances": 1503,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2456,
+    "distance_ci95": [
+      0.2387,
+      0.2525
+    ],
+    "severity_counts": {
+      "Minor": 448,
+      "Moderate": 669,
+      "Severe": 373,
+      "Critical": 13
+    },
+    "severity_pct": {
+      "Minor": 0.2981,
+      "Moderate": 0.4451,
+      "Severe": 0.2482,
+      "Critical": 0.0086
+    },
+    "pct_severe_plus_critical": 0.2568,
+    "harm_index_linear": 1.9674,
+    "harm_index_convex": 2.2502
+  },
+  "MMS__bodo": {
+    "model": "MMS",
+    "language": "bodo",
+    "n_utterances": 1054,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.7294,
+    "distance_ci95": [
+      0.7179,
+      0.7407
+    ],
+    "severity_counts": {
+      "Minor": 1,
+      "Moderate": 11,
+      "Severe": 314,
+      "Critical": 728
+    },
+    "severity_pct": {
+      "Minor": 0.0009,
+      "Moderate": 0.0104,
+      "Severe": 0.2979,
+      "Critical": 0.6907
+    },
+    "pct_severe_plus_critical": 0.9886,
+    "harm_index_linear": 3.6784,
+    "harm_index_convex": 6.7391
+  },
+  "MMS__kashmiri": {
+    "model": "MMS",
+    "language": "kashmiri",
+    "n_utterances": 911,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1992,
+    "distance_ci95": [
+      0.1924,
+      0.2063
+    ],
+    "severity_counts": {
+      "Minor": 357,
+      "Moderate": 468,
+      "Severe": 78,
+      "Critical": 8
+    },
+    "severity_pct": {
+      "Minor": 0.3919,
+      "Moderate": 0.5137,
+      "Severe": 0.0856,
+      "Critical": 0.0088
+    },
+    "pct_severe_plus_critical": 0.0944,
+    "harm_index_linear": 1.7113,
+    "harm_index_convex": 1.8321
+  },
+  "MMS__urdu": {
+    "model": "MMS",
+    "language": "urdu",
+    "n_utterances": 1094,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1885,
+    "distance_ci95": [
+      0.1803,
+      0.1964
+    ],
+    "severity_counts": {
+      "Minor": 534,
+      "Moderate": 384,
+      "Severe": 172,
+      "Critical": 4
+    },
+    "severity_pct": {
+      "Minor": 0.4881,
+      "Moderate": 0.351,
+      "Severe": 0.1572,
+      "Critical": 0.0037
+    },
+    "pct_severe_plus_critical": 0.1609,
+    "harm_index_linear": 1.6764,
+    "harm_index_convex": 1.8483
+  },
+  "OWSM__bengali": {
+    "model": "OWSM",
+    "language": "bengali",
+    "n_utterances": 1114,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1918,
+    "distance_ci95": [
+      0.1846,
+      0.1992
+    ],
+    "severity_counts": {
+      "Minor": 496,
+      "Moderate": 472,
+      "Severe": 142,
+      "Critical": 4
+    },
+    "severity_pct": {
+      "Minor": 0.4452,
+      "Moderate": 0.4237,
+      "Severe": 0.1275,
+      "Critical": 0.0036
+    },
+    "pct_severe_plus_critical": 0.1311,
+    "harm_index_linear": 1.6894,
+    "harm_index_convex": 1.8312
+  },
+  "OWSM__bodo": {
+    "model": "OWSM",
+    "language": "bodo",
+    "n_utterances": 1291,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.6245,
+    "distance_ci95": [
+      0.6156,
+      0.6337
+    ],
+    "severity_counts": {
+      "Minor": 10,
+      "Moderate": 25,
+      "Severe": 628,
+      "Critical": 628
+    },
+    "severity_pct": {
+      "Minor": 0.0077,
+      "Moderate": 0.0194,
+      "Severe": 0.4864,
+      "Critical": 0.4864
+    },
+    "pct_severe_plus_critical": 0.9729,
+    "harm_index_linear": 3.4516,
+    "harm_index_convex": 5.8838
+  },
+  "OWSM__dogri": {
+    "model": "OWSM",
+    "language": "dogri",
+    "n_utterances": 972,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2195,
+    "distance_ci95": [
+      0.2136,
+      0.2251
+    ],
+    "severity_counts": {
+      "Minor": 224,
+      "Moderate": 654,
+      "Severe": 94,
+      "Critical": 0
+    },
+    "severity_pct": {
+      "Minor": 0.2305,
+      "Moderate": 0.6728,
+      "Severe": 0.0967,
+      "Critical": 0.0
+    },
+    "pct_severe_plus_critical": 0.0967,
+    "harm_index_linear": 1.8663,
+    "harm_index_convex": 1.963
+  },
+  "OWSM__hindi": {
+    "model": "OWSM",
+    "language": "hindi",
+    "n_utterances": 1420,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.3186,
+    "distance_ci95": [
+      0.312,
+      0.325
+    ],
+    "severity_counts": {
+      "Minor": 135,
+      "Moderate": 718,
+      "Severe": 543,
+      "Critical": 24
+    },
+    "severity_pct": {
+      "Minor": 0.0951,
+      "Moderate": 0.5056,
+      "Severe": 0.3824,
+      "Critical": 0.0169
+    },
+    "pct_severe_plus_critical": 0.3993,
+    "harm_index_linear": 2.3211,
+    "harm_index_convex": 2.7711
+  },
+  "OWSM__kashmiri": {
+    "model": "OWSM",
+    "language": "kashmiri",
+    "n_utterances": 1173,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2077,
+    "distance_ci95": [
+      0.2015,
+      0.2136
+    ],
+    "severity_counts": {
+      "Minor": 371,
+      "Moderate": 693,
+      "Severe": 99,
+      "Critical": 10
+    },
+    "severity_pct": {
+      "Minor": 0.3163,
+      "Moderate": 0.5908,
+      "Severe": 0.0844,
+      "Critical": 0.0085
+    },
+    "pct_severe_plus_critical": 0.0929,
+    "harm_index_linear": 1.7852,
+    "harm_index_convex": 1.9037
+  },
+  "OWSM__santali": {
+    "model": "OWSM",
+    "language": "santali",
+    "n_utterances": 1232,
+    "severity_instrument": "char_distance",
+    "mean_distance": 1.0,
+    "distance_ci95": [
+      1.0,
+      1.0
+    ],
+    "severity_counts": {
+      "Minor": 0,
+      "Moderate": 0,
+      "Severe": 0,
+      "Critical": 1232
+    },
+    "severity_pct": {
+      "Minor": 0.0,
+      "Moderate": 0.0,
+      "Severe": 0.0,
+      "Critical": 1.0
+    },
+    "pct_severe_plus_critical": 1.0,
+    "harm_index_linear": 4.0,
+    "harm_index_convex": 8.0
+  },
+  "OWSM__tamil": {
+    "model": "OWSM",
+    "language": "tamil",
+    "n_utterances": 1503,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2776,
+    "distance_ci95": [
+      0.2715,
+      0.2839
+    ],
+    "severity_counts": {
+      "Minor": 188,
+      "Moderate": 915,
+      "Severe": 390,
+      "Critical": 10
+    },
+    "severity_pct": {
+      "Minor": 0.1251,
+      "Moderate": 0.6088,
+      "Severe": 0.2595,
+      "Critical": 0.0067
+    },
+    "pct_severe_plus_critical": 0.2661,
+    "harm_index_linear": 2.1477,
+    "harm_index_convex": 2.4338
+  },
+  "OWSM__urdu": {
+    "model": "OWSM",
+    "language": "urdu",
+    "n_utterances": 1244,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2817,
+    "distance_ci95": [
+      0.275,
+      0.2883
+    ],
+    "severity_counts": {
+      "Minor": 147,
+      "Moderate": 755,
+      "Severe": 334,
+      "Critical": 8
+    },
+    "severity_pct": {
+      "Minor": 0.1182,
+      "Moderate": 0.6069,
+      "Severe": 0.2685,
+      "Critical": 0.0064
+    },
+    "pct_severe_plus_critical": 0.2749,
+    "harm_index_linear": 2.1632,
+    "harm_index_convex": 2.4574
+  },
+  "Bengali_predictions.csv__bengali": {
+    "model": "Bengali_predictions.csv",
+    "language": "bengali",
+    "n_utterances": 1113,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2857,
+    "distance_ci95": [
+      0.2762,
+      0.295
+    ],
+    "severity_counts": {
+      "Minor": 179,
+      "Moderate": 608,
+      "Severe": 294,
+      "Critical": 32
+    },
+    "severity_pct": {
+      "Minor": 0.1608,
+      "Moderate": 0.5463,
+      "Severe": 0.2642,
+      "Critical": 0.0288
+    },
+    "pct_severe_plus_critical": 0.2929,
+    "harm_index_linear": 2.1608,
+    "harm_index_convex": 2.54
+  },
+  "Bodo_predictions.csv__bodo": {
+    "model": "Bodo_predictions.csv",
+    "language": "bodo",
+    "n_utterances": 1290,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.6784,
+    "distance_ci95": [
+      0.6675,
+      0.6898
+    ],
+    "severity_counts": {
+      "Minor": 6,
+      "Moderate": 28,
+      "Severe": 496,
+      "Critical": 760
+    },
+    "severity_pct": {
+      "Minor": 0.0047,
+      "Moderate": 0.0217,
+      "Severe": 0.3845,
+      "Critical": 0.5891
+    },
+    "pct_severe_plus_critical": 0.9736,
+    "harm_index_linear": 3.5581,
+    "harm_index_convex": 6.2992
+  },
+  "Dogri_predictions.csv__dogri": {
+    "model": "Dogri_predictions.csv",
+    "language": "dogri",
+    "n_utterances": 971,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1967,
+    "distance_ci95": [
+      0.1901,
+      0.2031
+    ],
+    "severity_counts": {
+      "Minor": 360,
+      "Moderate": 522,
+      "Severe": 88,
+      "Critical": 1
+    },
+    "severity_pct": {
+      "Minor": 0.3708,
+      "Moderate": 0.5376,
+      "Severe": 0.0906,
+      "Critical": 0.001
+    },
+    "pct_severe_plus_critical": 0.0917,
+    "harm_index_linear": 1.7219,
+    "harm_index_convex": 1.8167
+  },
+  "Hindi_predictions.csv__hindi": {
+    "model": "Hindi_predictions.csv",
+    "language": "hindi",
+    "n_utterances": 1419,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1641,
+    "distance_ci95": [
+      0.1568,
+      0.1717
+    ],
+    "severity_counts": {
+      "Minor": 828,
+      "Moderate": 383,
+      "Severe": 200,
+      "Critical": 8
+    },
+    "severity_pct": {
+      "Minor": 0.5835,
+      "Moderate": 0.2699,
+      "Severe": 0.1409,
+      "Critical": 0.0056
+    },
+    "pct_severe_plus_critical": 0.1466,
+    "harm_index_linear": 1.5687,
+    "harm_index_convex": 1.7322
+  },
+  "Kashmiri_predictions.csv__kashmiri": {
+    "model": "Kashmiri_predictions.csv",
+    "language": "kashmiri",
+    "n_utterances": 1172,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2369,
+    "distance_ci95": [
+      0.2297,
+      0.2445
+    ],
+    "severity_counts": {
+      "Minor": 295,
+      "Moderate": 697,
+      "Severe": 166,
+      "Critical": 14
+    },
+    "severity_pct": {
+      "Minor": 0.2517,
+      "Moderate": 0.5947,
+      "Severe": 0.1416,
+      "Critical": 0.0119
+    },
+    "pct_severe_plus_critical": 0.1536,
+    "harm_index_linear": 1.9138,
+    "harm_index_convex": 2.1032
+  },
+  "Santali_predictions.csv__santali": {
+    "model": "Santali_predictions.csv",
+    "language": "santali",
+    "n_utterances": 1231,
+    "severity_instrument": "char_distance",
+    "mean_distance": 0.9999,
+    "distance_ci95": [
+      0.9997,
+      1.0
+    ],
+    "severity_counts": {
+      "Minor": 0,
+      "Moderate": 0,
+      "Severe": 0,
+      "Critical": 1231
+    },
+    "severity_pct": {
+      "Minor": 0.0,
+      "Moderate": 0.0,
+      "Severe": 0.0,
+      "Critical": 1.0
+    },
+    "pct_severe_plus_critical": 1.0,
+    "harm_index_linear": 4.0,
+    "harm_index_convex": 8.0
+  },
+  "Tamil_predictions.csv__tamil": {
+    "model": "Tamil_predictions.csv",
+    "language": "tamil",
+    "n_utterances": 1502,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.2184,
+    "distance_ci95": [
+      0.2114,
+      0.225
+    ],
+    "severity_counts": {
+      "Minor": 607,
+      "Moderate": 607,
+      "Severe": 281,
+      "Critical": 7
+    },
+    "severity_pct": {
+      "Minor": 0.4041,
+      "Moderate": 0.4041,
+      "Severe": 0.1871,
+      "Critical": 0.0047
+    },
+    "pct_severe_plus_critical": 0.1917,
+    "harm_index_linear": 1.7923,
+    "harm_index_convex": 1.998
+  },
+  "Urdu_predictions.csv__urdu": {
+    "model": "Urdu_predictions.csv",
+    "language": "urdu",
+    "n_utterances": 1243,
+    "severity_instrument": "labse_cosine",
+    "mean_distance": 0.1229,
+    "distance_ci95": [
+      0.1154,
+      0.1306
+    ],
+    "severity_counts": {
+      "Minor": 877,
+      "Moderate": 236,
+      "Severe": 129,
+      "Critical": 1
+    },
+    "severity_pct": {
+      "Minor": 0.7056,
+      "Moderate": 0.1899,
+      "Severe": 0.1038,
+      "Critical": 0.0008
+    },
+    "pct_severe_plus_critical": 0.1046,
+    "harm_index_linear": 1.3998,
+    "harm_index_convex": 1.5068
+  }
+}

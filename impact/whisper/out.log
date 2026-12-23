@@ -1,0 +1,11 @@
+Loading model: /mount/studenten/arbeitsdaten-studenten4/shahidmm/SLT/whisper-small ...
+Running on: cuda
+
+
+============================================================
+  Language : BENGALI (bn)
+============================================================
+  Loading XKaab/ASR-Bengali_6hrs [bengali] valid (streaming, decode=False) ...
+  Saved → mls_whisper_bengali.json  (1300 samples)
+
+  --- Sanity check (first 3 samples) ---

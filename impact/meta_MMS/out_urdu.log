@@ -1,0 +1,32 @@
+Loading processor + model: facebook/mms-1b-all ...
+Running on: cuda  (target_lang=urd-script_arabic)
+
+Loading XKaab/ASR-Urdu_6hrs [valid] ...
+Columns: ['audio_filepath', 'text', 'duration', 'lang', 'samples', 'verbatim', 'normalized', 'speaker_id', 'scenario', 'task_name', 'gender', 'age_group', 'job_type', 'qualification', 'area', 'district', 'state', 'occupation', 'verification_report', 'unsanitized_verbatim', 'unsanitized_normalized']
+Using transcript column: 'normalized'
+Total samples: 3284  |  Using: 1094
+
+
+============================================================
+Samples scored : 1094 / 1094
+Overall WER    : 0.4229  (42.29%)
+Overall CER    : 0.1865  (18.65%)
+Predictions    : mms_urdu_predictions.csv
+============================================================
+
+--- Sanity check (first 3) ---
+ID   : 0
+REF  : گولڈرز گرین شمشان ہوپ لین لندن میں ان کی یادگار ہے
+HYP  : گول رز گرین شمشان ہوپ لین لندن میں ان کی یاد گار ہے
+WER  : 0.3636   CER: 0.04
+--------------------------------------------------
+ID   : 1
+REF  : اس کے بعد ناگالینڈ نائنٹین سکسٹی ٹو میں پارلیمنٹ کے ذریعہ ریاست ناگالینڈ ایکٹ کے نفاذ کے ساتھ ریاست کا درجہ حاصل کیا
+HYP  : اس کے وعد ناگا لینڈ 196 میں پارلیمینٹ کے ذریعے ریاست ناگا لینڈ ایکٹ کے نفال کے ساتھ ریاست کا درجہ حاصل کیا
+WER  : 0.4348   CER: 0.1897
+--------------------------------------------------
+ID   : 2
+REF  : وعلیکم السلام آپ علمہ بول رہی ہیں
+HYP  : لگو ماسلام ابالمع بولی ہیں
+WER  : 0.8571   CER: 0.4545
+--------------------------------------------------

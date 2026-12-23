@@ -1,0 +1,32 @@
+Loading processor + model: facebook/mms-1b-all ...
+Running on: cuda  (target_lang=urd-script_arabic)
+
+Loading XKaab/ASR-Kashmiri_4hrs [valid] ...
+Columns: ['audio_filepath', 'text', 'duration', 'lang', 'samples', 'verbatim', 'normalized', 'speaker_id', 'scenario', 'task_name', 'gender', 'age_group', 'job_type', 'qualification', 'area', 'district', 'state', 'occupation', 'verification_report', 'unsanitized_verbatim', 'unsanitized_normalized']
+Using transcript column: 'normalized'
+Total samples: 2733  |  Using: 911
+
+
+============================================================
+Samples scored : 911 / 911
+Overall WER    : 0.9747  (97.47%)
+Overall CER    : 0.5938  (59.38%)
+Predictions    : mms_kashmiri_predictions.csv
+============================================================
+
+--- Sanity check (first 3) ---
+ID   : 0
+REF  : مےٚ ہاو سٲرے قسمٕکۍ زاہ دۄہ چیٖز
+HYP  : محال سار قسمکق زہ چ
+WER  : 1.0   CER: 0.5312
+--------------------------------------------------
+ID   : 1
+REF  : ہیٚلو
+HYP  : لو
+WER  : 1.0   CER: 0.6
+--------------------------------------------------
+ID   : 2
+REF  : ہیٚلو اَلسلام علیکُم
+HYP  : الہ اسلملکو
+WER  : 1.0   CER: 0.6
+--------------------------------------------------

@@ -1,0 +1,106 @@
+{
+  "predictions_bengali.csv": {
+    "n_utterances": 1113,
+    "wer": 0.3758,
+    "wer_ci95": [
+      0.3534,
+      0.4052
+    ],
+    "cer": 0.2392,
+    "cer_ci95": [
+      0.2209,
+      0.2639
+    ]
+  },
+  "predictions_bodo.csv": {
+    "n_utterances": 1290,
+    "wer": 2.2506,
+    "wer_ci95": [
+      2.064,
+      2.4479
+    ],
+    "cer": 1.296,
+    "cer_ci95": [
+      1.1936,
+      1.4049
+    ]
+  },
+  "predictions_dogri.csv": {
+    "n_utterances": 971,
+    "wer": 0.9626,
+    "wer_ci95": [
+      0.9312,
+      1.0013
+    ],
+    "cer": 0.687,
+    "cer_ci95": [
+      0.6615,
+      0.7177
+    ]
+  },
+  "predictions_hindi.csv": {
+    "n_utterances": 1419,
+    "wer": 0.3929,
+    "wer_ci95": [
+      0.3596,
+      0.4377
+    ],
+    "cer": 0.2867,
+    "cer_ci95": [
+      0.2538,
+      0.3324
+    ]
+  },
+  "predictions_kashmiri.csv": {
+    "n_utterances": 1172,
+    "wer": 1.7552,
+    "wer_ci95": [
+      1.6266,
+      1.8973
+    ],
+    "cer": 1.2108,
+    "cer_ci95": [
+      1.1238,
+      1.3054
+    ]
+  },
+  "predictions_santali.csv": {
+    "n_utterances": 1231,
+    "wer": 1.5775,
+    "wer_ci95": [
+      1.4211,
+      1.7519
+    ],
+    "cer": 1.5422,
+    "cer_ci95": [
+      1.4333,
+      1.6696
+    ]
+  },
+  "predictions_tamil.csv": {
+    "n_utterances": 1502,
+    "wer": 0.6124,
+    "wer_ci95": [
+      0.6,
+      0.6252
+    ],
+    "cer": 0.2987,
+    "cer_ci95": [
+      0.2867,
+      0.3123
+    ]
+  },
+  "predictions_urdu.csv": {
+    "n_utterances": 1243,
+    "wer": 0.3919,
+    "wer_ci95": [
+      0.3497,
+      0.4434
+    ],
+    "cer": 0.2772,
+    "cer_ci95": [
+      0.2403,
+      0.323
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "indicconformer__bengali.csv": {
+    "n_utterances": 1114,
+    "wer": 0.1299,
+    "wer_ci95": [
+      0.1226,
+      0.1381
+    ],
+    "cer": 0.0517,
+    "cer_ci95": [
+      0.0473,
+      0.0564
+    ]
+  },
+  "indicconformer__bodo.csv": {
+    "n_utterances": 1291,
+    "wer": 0.2498,
+    "wer_ci95": [
+      0.238,
+      0.262
+    ],
+    "cer": 0.0786,
+    "cer_ci95": [
+      0.0734,
+      0.0842
+    ]
+  },
+  "indicconformer__dogri.csv": {
+    "n_utterances": 972,
+    "wer": 0.3046,
+    "wer_ci95": [
+      0.2936,
+      0.3159
+    ],
+    "cer": 0.1517,
+    "cer_ci95": [
+      0.1438,
+      0.1597
+    ]
+  },
+  "indicconformer__hindi.csv": {
+    "n_utterances": 1420,
+    "wer": 0.1657,
+    "wer_ci95": [
+      0.1573,
+      0.1742
+    ],
+    "cer": 0.0828,
+    "cer_ci95": [
+      0.077,
+      0.0887
+    ]
+  },
+  "indicconformer__kashmiri.csv": {
+    "n_utterances": 1173,
+    "wer": 0.3893,
+    "wer_ci95": [
+      0.3778,
+      0.4009
+    ],
+    "cer": 0.1498,
+    "cer_ci95": [
+      0.1439,
+      0.1557
+    ]
+  },
+  "indicconformer__santali.csv": {
+    "n_utterances": 1232,
+    "wer": 0.3253,
+    "wer_ci95": [
+      0.311,
+      0.3391
+    ],
+    "cer": 0.1171,
+    "cer_ci95": [
+      0.1094,
+      0.1255
+    ]
+  },
+  "indicconformer__tamil.csv": {
+    "n_utterances": 1503,
+    "wer": 0.3451,
+    "wer_ci95": [
+      0.3343,
+      0.356
+    ],
+    "cer": 0.1082,
+    "cer_ci95": [
+      0.1034,
+      0.1131
+    ]
+  },
+  "indicconformer__urdu.csv": {
+    "n_utterances": 1244,
+    "wer": 0.0974,
+    "wer_ci95": [
+      0.0908,
+      0.1047
+    ],
+    "cer": 0.0509,
+    "cer_ci95": [
+      0.0462,
+      0.0557
+    ]
+  }
+}

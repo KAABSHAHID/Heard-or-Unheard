@@ -1,0 +1,126 @@
+severity_analysis.py starting; 1 argument(s): ['per_utterance_severity.csv']
+Loaded 59029 rows covering 48/48 model x language cells.
+
+[OK] re-derived levels vs CSV `level` column: 0 mismatches / 59029 rows.
+
+========================================================================
+1. THRESHOLD SENSITIVITY (+/-0.05)
+========================================================================
+  [CHANGE] %s+c ordering, LRL, thresholds (0.2, 0.39999999999999997, 0.65):
+           base : ['indicconformer', 'mms', 'owsm', 'whisper', 'seamless', 'indic-seamless']
+           shift: ['indicconformer', 'owsm', 'mms', 'whisper', 'seamless', 'indic-seamless']
+
+  VERDICT: uncomment VARIANT B only (HI orderings stable; some %s+c detail moved).
+
+  Appendix C convex-weight (1,2,4,8) claim: FAIL (ranking by HI CHANGES -- fix the appendix text!)
+
+========================================================================
+2. WRITING tab_sev_lang.tex
+========================================================================
+  wrote tab_sev_lang.tex -- move it next to main.tex, then uncomment the
+  appendix section (sec:appendix-sevlang) and the pointer in Sec 4.4.
+
+========================================================================
+3. IN-TEXT FIGURE VERIFICATION
+========================================================================
+  [PASS] OWSM on Hindi: text says 39.9%s+c, recomputed 39.9
+  [PASS] Whisper-v3 on Hindi: text says 14.7%s+c, recomputed 14.7
+  [PASS] Whisper-v3 on Bengali: text says 29.3%s+c, recomputed 29.3
+  IndicConformer benign share (Minor+Moderate) per language:
+    Hindi     Minor  90.1   Min+Mod  98.7
+    Tamil     Minor  93.3   Min+Mod  98.4
+    Urdu      Minor  92.8   Min+Mod  98.7
+    Bengali   Minor  95.2   Min+Mod  99.3
+    Kashmiri  Minor  91.6   Min+Mod  98.6
+    Dogri     Minor  95.1   Min+Mod  98.9
+    Santali   Minor  74.1   Min+Mod  90.4
+    Bodo      Minor  75.4   Min+Mod  89.9
+  general-model s+c on LRL: per-language MIN 7.2; tier-averaged MIN 53.9 (PASS for the tier-averaged claim)
+
+========================================================================
+4. CANDIDATE ROWS FOR tab_examples.tex (top 3 each; pick one, paste, done)
+========================================================================
+
+  --- Row 1: Critical, Whisper on Hindi ---
+  utt=631  wer=1.00  d=0.951  model=Whisper-v3
+  Hindi & Whisper-v3 & \dev{ठीक ठीक फाइनल फाइनल ठीक ठीक} \emph{([gloss])} & \dev{जिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिजजिज}[...] \emph{([gloss])} & Critical \\
+  utt=940  wer=1.00  d=0.635  model=Whisper-v3
+  Hindi & Whisper-v3 & \dev{समझ रहे हो ना आप} \emph{([gloss])} & \dev{अमेद रणाब} \emph{([gloss])} & Critical \\
+  utt=1056  wer=1.00  d=0.621  model=Whisper-v3
+  Hindi & Whisper-v3 & \dev{आप क्या चाहते हैं हमसे बताइए} \emph{([gloss])} & \dev{अपकाचा अफेयम्स हवाती है} \emph{([gloss])} & Critical \\
+
+  --- Row 2: wrong-script Santali (Ol Chiki reference, non-Ol-Chiki output) ---
+  utt=0  wer=1.00  d=1.000  model=Indic-Seamless
+  Santali & Indic-Seamless & \olck{ᱦᱮᱸ ᱦᱮᱞᱳ ᱚᱠᱚᱭ ᱪᱚᱝ} \emph{([gloss])} & \beng{হ্যাঁ হ্যালো বলছি} \emph{([gloss])} & Critical \\
+  utt=1  wer=1.00  d=1.000  model=Indic-Seamless
+  Santali & Indic-Seamless & \olck{ᱟᱪᱪᱷᱟ ᱨᱚᱲ ᱢᱮ} \emph{([gloss])} & \beng{আচ্ছা রোডে} \emph{([gloss])} & Critical \\
+  utt=2  wer=1.00  d=1.000  model=Indic-Seamless
+  Santali & Indic-Seamless & \olck{ᱦᱮᱸ ᱡᱚᱜᱚᱫᱷᱚᱱ ᱢᱩᱨᱢᱩ ᱠᱟᱱᱜᱤᱭᱟᱹᱧ} \emph{([gloss])} & \beng{হ্যাঁ যোগদান মুরমুখান গেং} \emph{([gloss])} & Critical \\
+
+  --- Row 3: net-hallucinated Bodo, Indic-Seamless (WER > 1) ---
+  utt=168  wer=42.75  d=1.000  model=Indic-Seamless
+  Bodo & Indic-Seamless & \dev{आरो खेराइ खेराइ दं} \emph{([gloss])} & \dev{और फिर, फिर से, फिर से, फिर से, फिर से, फिर से, फिर से, फिर से, फिर से, फिर से, फिर से, फि}[...] \emph{([gloss])} & Critical \\
+  utt=952  wer=36.43  d=1.000  model=Indic-Seamless
+  Bodo & Indic-Seamless & \dev{बेनिफ्राय होयै होयै होनानै दिनाव खेबथाम जाहोनानै} \emph{([gloss])} & \dev{तो, यह है कि यह है कि यह है कि यह है कि यह है कि यह है कि यह है कि यह है कि यह है कि यह है}[...] \emph{([gloss])} & Critical \\
+  utt=542  wer=32.00  d=1.000  model=Indic-Seamless
+  Bodo & Indic-Seamless & \dev{ओमफ्राय आरो आर'नाइआलाय आर'नाइआ मा माबायदि दामै फानो} \emph{([gloss])} & \dev{और और और और और और और और और और और और और और और और और और और और और और और और और और और और और और}[...] \emph{([gloss])} & Critical \\
+
+  --- Row 4: Minor, IndicConformer on Hindi (nonzero WER, benign) ---
+  utt=358  wer=0.03  d=0.000  model=IndicConformer
+  Hindi & IndicConformer & \dev{मारपीट ही करते हैं उसके बाद पुलिस भी कुछ नहीं करती है पुलिस भी अपनी काम पर ड्यूटी पर ध्यान}[...] \emph{([gloss])} & \dev{मारपीट ही करते हैं उसके बाद पुलिस भी कुछ नहीं करती है पुलिस भी अपने काम पर ड्यूटी पर ध्यान}[...] \emph{([gloss])} & Minor \\
+  utt=313  wer=0.05  d=0.000  model=IndicConformer
+  Hindi & IndicConformer & \dev{या मार्केट करना हो या शहर बनारस जाना हो तो पचास सौ किलोमीटर की दूरी आदमी आराम से तय कर सकत}[...] \emph{([gloss])} & \dev{या मार्केट करना हो या शहर बनारस जाना हो तो पचास सौ किलोमीटर का दूरी आदमी आराम से तय कर सकत}[...] \emph{([gloss])} & Minor \\
+  utt=297  wer=0.07  d=0.000  model=IndicConformer
+  Hindi & IndicConformer & \dev{इसमें कम भी पैसा रहेगा तो कम भी पैसे में यात्रा हो जाती है इसमें} \emph{([gloss])} & \dev{इसमें कम भी पैसा रहेगा तो कम भी पैसे में यात्रा हो जाता है इसमें} \emph{([gloss])} & Minor \\
+
+========================================================================
+5. OUTPUT SCRIPT AUDIT (share of hypotheses by dominant script)
+========================================================================
+
+  Hindi (expected Devanagari):
+    MMS              in-script  81.4%   |  Latin 15.4%, empty/other 3.2%
+    SeamlessM4T      in-script  52.0%   |  Latin 48.0%, empty/other 0.1%
+    OWSM             in-script  98.2%   |  empty/other 1.7%, Arabic 0.1%
+    Whisper-v3       in-script  99.4%   |  Latin 0.5%, empty/other 0.1%
+
+  Tamil (expected Tamil):
+    MMS              in-script  83.1%   |  Latin 11.4%, empty/other 5.5%
+    SeamlessM4T      in-script  70.5%   |  Latin 29.1%, empty/other 0.4%
+    OWSM             in-script  98.8%   |  empty/other 1.2%
+
+  Urdu (expected Arabic):
+    MMS              in-script  96.0%   |  empty/other 4.0%
+    SeamlessM4T      in-script  99.1%   |  Latin 0.6%, empty/other 0.2%
+    OWSM             in-script  98.0%   |  empty/other 2.0%
+
+  Bengali (expected Bengali):
+    MMS              in-script  87.3%   |  empty/other 10.5%, Latin 2.2%
+    SeamlessM4T      in-script  82.0%   |  Latin 17.7%, empty/other 0.4%
+    OWSM             in-script  98.3%   |  empty/other 1.7%
+    Whisper-v3       in-script  90.1%   |  Latin 8.7%, empty/other 1.2%
+
+  Kashmiri (expected Arabic):
+    MMS              in-script  98.0%   |  empty/other 2.0%
+    SeamlessM4T      in-script  99.0%   |  Latin 0.9%, empty/other 0.2%
+    OWSM             in-script  98.6%   |  empty/other 1.4%
+
+  Dogri (expected Devanagari):
+    MMS              in-script  98.1%   |  empty/other 1.9%
+    SeamlessM4T      in-script  65.5%   |  Latin 34.4%, empty/other 0.1%
+    OWSM             in-script  99.3%   |  empty/other 0.2%, Latin 0.2%, Arabic 0.2%
+
+  Santali (expected OlChiki):
+    SeamlessM4T      in-script   0.0%   |  Devanagari 73.9%, Latin 26.1%, empty/other 0.1%
+    Indic-Seamless   in-script   0.0%   |  Bengali 74.1%, Latin 22.0%, empty/other 3.7%
+    OWSM             in-script   0.0%   |  Devanagari 98.9%, empty/other 1.1%
+    Whisper-v3       in-script   0.0%   |  Bengali 82.2%, Latin 15.6%, empty/other 2.2%
+
+  Bodo (expected Devanagari):
+    MMS              in-script  62.4%   |  Latin 34.2%, empty/other 3.4%
+    SeamlessM4T      in-script  47.3%   |  Latin 52.7%, empty/other 0.1%
+    OWSM             in-script  99.1%   |  Latin 0.5%, empty/other 0.4%
+    Whisper-v3       in-script  99.3%   |  Latin 0.7%
+
+  (languages/models not listed are >=99.5% in the expected script)
+
+Done. Remember: glosses are yours to write -- the script cannot translate.

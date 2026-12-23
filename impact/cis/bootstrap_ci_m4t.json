@@ -1,0 +1,106 @@
+{
+  "seamless__bengali.csv": {
+    "n_utterances": 1114,
+    "wer": 0.5143,
+    "wer_ci95": [
+      0.4912,
+      0.5403
+    ],
+    "cer": 0.3694,
+    "cer_ci95": [
+      0.3464,
+      0.3949
+    ]
+  },
+  "seamless__bodo.csv": {
+    "n_utterances": 1291,
+    "wer": 1.9635,
+    "wer_ci95": [
+      1.8213,
+      2.1215
+    ],
+    "cer": 1.2956,
+    "cer_ci95": [
+      1.2144,
+      1.384
+    ]
+  },
+  "seamless__dogri.csv": {
+    "n_utterances": 972,
+    "wer": 0.939,
+    "wer_ci95": [
+      0.9138,
+      0.9687
+    ],
+    "cer": 0.7121,
+    "cer_ci95": [
+      0.6831,
+      0.7459
+    ]
+  },
+  "seamless__hindi.csv": {
+    "n_utterances": 1420,
+    "wer": 0.5931,
+    "wer_ci95": [
+      0.5636,
+      0.6297
+    ],
+    "cer": 0.5212,
+    "cer_ci95": [
+      0.4912,
+      0.5525
+    ]
+  },
+  "seamless__kashmiri.csv": {
+    "n_utterances": 1173,
+    "wer": 1.3676,
+    "wer_ci95": [
+      1.2917,
+      1.4544
+    ],
+    "cer": 0.9204,
+    "cer_ci95": [
+      0.8738,
+      0.9709
+    ]
+  },
+  "seamless__santali.csv": {
+    "n_utterances": 1232,
+    "wer": 1.3984,
+    "wer_ci95": [
+      1.3076,
+      1.4997
+    ],
+    "cer": 1.2403,
+    "cer_ci95": [
+      1.179,
+      1.307
+    ]
+  },
+  "seamless__tamil.csv": {
+    "n_utterances": 1503,
+    "wer": 0.9263,
+    "wer_ci95": [
+      0.8838,
+      0.9769
+    ],
+    "cer": 0.6289,
+    "cer_ci95": [
+      0.5967,
+      0.6623
+    ]
+  },
+  "seamless__urdu.csv": {
+    "n_utterances": 1244,
+    "wer": 0.3623,
+    "wer_ci95": [
+      0.3269,
+      0.4111
+    ],
+    "cer": 0.2604,
+    "cer_ci95": [
+      0.2299,
+      0.3013
+    ]
+  }
+}

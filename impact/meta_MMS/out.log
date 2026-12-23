@@ -1,0 +1,32 @@
+Loading processor + model: facebook/mms-1b-all ...
+Running on: cuda  (target_lang=hin)
+
+Loading XKaab/ASR-Bodo_5hrs [valid] ...
+Columns: ['audio_filepath', 'text', 'duration', 'lang', 'samples', 'verbatim', 'normalized', 'speaker_id', 'scenario', 'task_name', 'gender', 'age_group', 'job_type', 'qualification', 'area', 'district', 'state', 'occupation', 'verification_report', 'unsanitized_verbatim', 'unsanitized_normalized']
+Using transcript column: 'normalized'
+Total samples: 3163  |  Using: 1054
+
+
+============================================================
+Samples scored : 1054 / 1054
+Overall WER    : 1.0228  (102.28%)
+Overall CER    : 0.6119  (61.19%)
+Predictions    : mms_bodo_predictions.csv
+============================================================
+
+--- Sanity check (first 3) ---
+ID   : 0
+REF  : औ
+HYP  : ो
+WER  : 1.0   CER: 1.0
+--------------------------------------------------
+ID   : 1
+REF  : नै न'आवनो दंलाबायो ओरैनो
+HYP  : नoन oँ दूँगा wा rन
+WER  : 1.0   CER: 0.7083
+--------------------------------------------------
+ID   : 2
+REF  : हो
+HYP  : 
+WER  : 1.0   CER: 1.0
+--------------------------------------------------
